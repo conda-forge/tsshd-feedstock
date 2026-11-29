@@ -1,5 +1,5 @@
 context:
-  version: "0.1.10"
+  version: "0.1.11"
 
 package:
   name: tsshd
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/trzsz/tsshd/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 32b4026724acb076514fe00ab380ab8f3167af6ab3568787a6c4db57be0fced0
+  sha256: 60319f03c32f63edab931ea95abbd515f34d82fe2cd961e633eae8a609d8beea
 
 build:
   number: 0
